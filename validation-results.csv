@@ -1,0 +1,13 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,16 correct outputs,16 correct outputs,pass,simulation_result.png (T01-T16)
+T02,Missing or empty input,x,x,pass,simulation_result.png (T17)
+T03,Constraint violation,x,x,pass,simulation_result.png (T18)
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,,,
+,,,i,,
